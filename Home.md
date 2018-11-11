@@ -1,4 +1,5 @@
 Prvi izvestaj
+
 Postavila sam raniju verziju projekta za pocetak. U njemu je odradjeno sledece: 
 Dodala sam iscrtavanje slike, kretanje igraca na 'a' i 'd' i skupljanje blokova(padaju blokovi razlicitih boja i gubis zivote ako propustis dobar blok ili pokupis pogresan).Odradjenje osnovne stvari po pitanju logike,kretanje i hvatanje blokova, iscrtavanje. Od 6 boja(crvena,zelena,plava,zuta,crna, bela) se biraju dve koje ce se koristiti za formiranje slike.Blok koji se pomera je one boje koju treba sakupiti i ako se pokupi ispravan blok on se dodaje u sliku.Blokovi na dnu matrice imaju indeks 0.(u ranijim verzijama koje sam kacila bio je 8 pa sam to sredila) Ispisuje se you win ako napunimo sliku.Dodata logika za zivote(ako pokupis onaj pogresan ili ne pokupis onaj koji je trebalo gubis zivot). Dodato je osvetljenje, animacije. Dodati ukrasi da bi igra izgledala zanimljivije.(Ova srca sto menjaju boju je bilo slucajno zbog koda iznad koji postavlja neku boju, ali je meni izgledalo bas zanimljivo pa sam ostavila tako).
 
