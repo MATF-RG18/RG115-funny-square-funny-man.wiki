@@ -6,7 +6,7 @@ Ono sto planiram da uradim za sledecu nedelju: Sistem za vise nivoa i da napravi
 
 Par slika sto se tice prvog izvestaja
 
-
+![](slika1.png)
 
 
 
