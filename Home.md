@@ -8,6 +8,8 @@ Par slika sto se tice prvog izvestaja
 
 ![](slika1.png)
 
+![](slika2.png)
+
 
 
 
