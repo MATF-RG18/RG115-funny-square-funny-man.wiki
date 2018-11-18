@@ -12,6 +12,13 @@ Par slika sto se tice prvog izvestaja
 ![](slika2.png)
 
 
+Drugi izvestaj:
+
+Odradila sam naredni(drugi) nivo igrice.Sustinski je ista logika koriscena kao u prvom sem sto se sada formira drugacija slika koja ce predstavljati telo finalne slike koju dobijamo ako igrac uspesno predje igricu. Ima oblik strelice  sto cu kasnije mozda malo i modifikovati.
+Naredne nedelje je u planu sledeci nivo ili cu se pozabaviti poenima i mozda malo modifikovati ovaj drugi nivo.
+
+Par slika sto se tice drugog izvestaja:
+![](slika3.png)
 
 
 
