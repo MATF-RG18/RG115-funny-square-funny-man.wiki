@@ -18,7 +18,10 @@ Odradila sam naredni(drugi) nivo igrice.Sustinski je ista logika koriscena kao u
 Naredne nedelje je u planu sledeci nivo ili cu se pozabaviti poenima i mozda malo modifikovati ovaj drugi nivo.
 
 Par slika sto se tice drugog izvestaja:
+
 ![](slika3.png)
+
+![](slika4.png)
 
 
 
