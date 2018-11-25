@@ -32,6 +32,8 @@ Par slika sto se tice treceg izvestaja:
 
 ![](slika5.png)
 
+![](slika6.png)
+
 
 
 
