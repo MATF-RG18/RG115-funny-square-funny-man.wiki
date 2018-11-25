@@ -23,7 +23,14 @@ Par slika sto se tice drugog izvestaja:
 
 ![](slika4.png)
 
+Treci izvestaj:
 
+Odradjena je verzija sa ucitavanjem levela iz fajla levels.txt posto fajl moze da se menja u bilo kom trenutku, ne mora program ponovo da se kompilira da bi imao drugaciji level. Format levels.txt je n-broj levela, svaki level je predstavljen kao 9x9 matrica 0 i 1. Odradjen je i treci level, slika predstavlja "noge" nase finalne slike, odnosno tela.. Mozda slika sada deluje malo drugacije to je zato sto su blokovi jedne boje malo priblizeni kameri.
+Za sledecu nedelju imam u planu da odradim jos neku animaciju kada se predje nivo, nekako kao da se kamera pomera na dole, kao neki prelaz na sledeci level...A u nekoj narednoj i da se odzumira slika i da se vidi sve.
+
+Par slika sto se tice treceg izvestaja:
+
+![](slika5.png)
 
 
 
