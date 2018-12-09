@@ -34,6 +34,17 @@ Par slika sto se tice treceg izvestaja:
 
 ![](slika6.png)
 
+Cetvrti izvestaj:
+
+Primetila sam bag u prethodnom commit-u gde kada se napuni ceo level iz nekog razloga se popuni polje koje se pokupi na kraju prethodnog levela. Sada je to reseno, kao sto je i dodata jedna linija koda koja je bila izostavljena sto se tice promenljive brojLevela...Izostavljena je dodela brojLevela=n;
+Za sledecu nedelju imam u planu da odradim napomenuti prelaz na sledeci level iz prethodnog izvestaja.
+
+Trenutno stanje ekrana(nepromenjeno u odnosu na prethodnu nedelju).
+Slika:
+
+![](slika7.png)
+
+
 
 
 
