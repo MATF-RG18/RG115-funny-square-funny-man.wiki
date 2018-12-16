@@ -52,7 +52,7 @@ Za sledecu u nedelju je u planu da dodam neke poene ili mogucnost da se dobije z
 Par slika sto se tice trenutnog stanja ekrana:
 ![](slika8.png)
 
-
+![](slika9.png)
 
 
 
