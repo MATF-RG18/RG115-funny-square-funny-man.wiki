@@ -54,6 +54,6 @@ Par slika sto se tice trenutnog stanja ekrana:
 
 ![](slika9.png)
 
-
+![](slika10.png)
 
 
