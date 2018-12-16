@@ -44,6 +44,14 @@ Slika:
 
 ![](slika7.png)
 
+Peti izvestaj:
+Odradjena je animacija prelaza na sledeci level i animacija odzumiranja kada igrac zavrsi sve levele.Takodje promenila sam logiku padanja blokova tako da svaki put pada blok koji nam treba posto ako padaju random blokovi(koji treba i koji ne treba) mnogo dugo bi trajalo da se predje igra.
+Dodala sam i jedan commit gde se komandom space popune svi blokovi u levelu.
+Za sledecu u nedelju je u planu da dodam neke poene ili mogucnost da se dobije zivot ukoliko igrac ne promasi neki broj blokova za redom ili tako nesto..
+
+Par slika sto se tice trenutnog stanja ekrana:
+![](slika8.png)
+
 
 
 
