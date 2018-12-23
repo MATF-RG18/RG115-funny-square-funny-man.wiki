@@ -56,4 +56,14 @@ Par slika sto se tice trenutnog stanja ekrana:
 
 ![](slika10.png)
 
+Sesti izvestaj:
+
+Dodat je komboBrojac koji broji koliko blokova za redom je igrac uhvatio i potrebnoZaNoviZivot koji oznacava na koliko blokova dobijamo nov zivot. Dodat je i bar sa leve strane koji nam vizuelno pokazuje koliko smo blokova za redom pokupili i kada se on napuni onda dobijamo nov zivot.
+Za sledecu nedelju imam u planu da odradim deo sa poenima npr svaki blok je 10 poena i ako ne propusti igrac blokove neko vreme to se duplira ili tako nesto.
+
+Par slika sto se tice trenutnog stanja ekrana:
+![](slika11.png)
+
+![](slika12.png)
+
 
