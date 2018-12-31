@@ -66,4 +66,11 @@ Par slika sto se tice trenutnog stanja ekrana:
 
 ![](slika12.png)
 
+Sedmi izvestaj:
+
+Dodate su int poeni i potrebnoZaScoreKombo i funkcija dodaj poene u kojoj se na osnovu komboBrojac(ovaj brojac koristimo i za dodavanje zivota) racuna koliko poena treba da se doda. Tako da se na svakih potrebnoZaScoreKombo poena duplira broj poena koji se dobija. Krece od 10 poena, ako pokupis 10 za redom onda sledece dobijas 20 pa 40 itd...
+
+Slika trenutnog ekrana:
+![](slika13.png)
+
 
