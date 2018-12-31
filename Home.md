@@ -73,4 +73,4 @@ Dodate su int poeni i potrebnoZaScoreKombo i funkcija dodaj poene u kojoj se na 
 Slika trenutnog ekrana:
 ![](slika13.png)
 
-
+----------------------------------------------KRAJ PROJEKTA-----------------------------------------------------------
